@@ -128,16 +128,10 @@ The project includes an interactive web interface developed using Streamlit.
 - User-friendly interface for interacting with the trained model.
 
 ### Application Preview
-
-*Add screenshots of your application here.*
-
-For example:
-
-```markdown
-![Application Interface](screenshots/app-interface.png)
-```
-
----
+<img width="928" height="385" alt="Screenshot 2026-12-25 230722" src="https://github.com/user-attachments/assets/a792ef96-d6a7-4351-9d26-a7d08c73e190" />
+<img width="846" height="406" alt="Screenshot 2026-12-25 230754" src="https://github.com/user-attachments/assets/9284ba65-df54-4a29-9c58-dded10795b10" />
+<img width="899" height="377" alt="Screenshot 2026-12-25 230856" src="https://github.com/user-attachments/assets/cd116657-87f8-4acd-b99b-3f70432fad46" />
+<img width="889" height="326" alt="Screenshot 2026-12-25 230933" src="https://github.com/user-attachments/assets/1fb9fe41-1119-4a0b-a2a9-8bee87bee953" />
 
 ## 🛠️ Technologies Used
 
